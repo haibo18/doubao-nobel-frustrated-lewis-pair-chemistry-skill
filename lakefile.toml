@@ -1,0 +1,11 @@
+name = "doubao-nobel-frustrated-lewis-pair-chemistry-skill"
+
+[[lean_lib]]
+name = "NobelDaily"
+
+[[lean_exe]]
+name = "NobelDaily"
+root = "NobelDaily"
+
+[[defaultTargets]]
+target = "NobelDaily"
